@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>QuantumTecnology.FalconDataHub</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Gustavo Santarosa</Authors>
+    <Company>Quantum Tecnology</Company>
+    <Description>SDK C#/.NET oficial do Falcon DataHub — dados públicos do Brasil (placas, CNPJ, CEP, FIPE, ações, códigos fiscais e mais).</Description>
+    <PackageTags>falcon;datahub;placa;cnpj;cep;fipe;brasil;sdk</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://datahub.falcon-server.com.br</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Quantum-Tecnology/falcon-datahub-sdk-csharp</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
