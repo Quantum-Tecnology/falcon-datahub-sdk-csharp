@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '8.0.x'
-      - run: dotnet test -c Release
+      - run: dotnet test tests/FalconDataHub.Tests/FalconDataHub.Tests.csproj -c Release
       - run: dotnet pack src/FalconDataHub/FalconDataHub.csproj -c Release -o ./nupkg
       - name: NuGet Login (Trusted Publishing)
         id: login

@@ -13,5 +13,5 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '8.0.x'
-      - run: dotnet restore
-      - run: dotnet test --no-restore --verbosity normal
+      - run: dotnet restore tests/FalconDataHub.Tests/FalconDataHub.Tests.csproj
+      - run: dotnet test tests/FalconDataHub.Tests/FalconDataHub.Tests.csproj --no-restore --verbosity normal
