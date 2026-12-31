@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PackageId>QuantumTecnology.FalconDataHub</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Gustavo Santarosa</Authors>
     <Company>Quantum Tecnology</Company>
     <Description>SDK C#/.NET oficial do Falcon DataHub — dados públicos do Brasil (placas, CNPJ, CEP, FIPE, ações, códigos fiscais e mais).</Description>

@@ -2,7 +2,7 @@ namespace QuantumTecnology.FalconDataHub;
 
 public sealed class FalconConfig
 {
-    public const string DefaultBaseUrl = "https://beta.falcon-server.com.br:8443/data-hub";
+    public const string DefaultBaseUrl = "https://datahub-api.falcon-server.com.br";
 
     public string Token { get; }
     public string BaseUrl { get; }
